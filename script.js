@@ -13,3 +13,4 @@ document.addEventListener("DOMContentLoaded", function(){
     document.getElementById("result2").textContent = "You're currently taking " + course + " Degree!";
  });
 });
+//Ranford
